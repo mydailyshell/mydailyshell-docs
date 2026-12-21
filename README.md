@@ -7,13 +7,13 @@
 
 Build a developer workspace from a fresh Debian install. You'll write a project note, edit it in Vim, find it again with ripgrep, and track its changes in Git. By the last course, you'll have a Bash script that recreates your folder structure on a clean machine.
 
-**8 courses · 35 lessons · Free videos, notes and PDFs**
+**8 courses planned · 35 lessons · Free Markdown notes and exercises**
 
 [Start here](#start-here) · [Course map](#course-map) · [All lessons](#all-lessons) · [Discussions](https://github.com/mydailyshell/mydailyshell-docs/discussions)
 
 ## Start here
 
-**Coming soon · C01L01 · Your First 10 Minutes in the Linux Terminal**
+**[C01L01 · Your First Linux Terminal Commands](01-terminal-essentials/C01L01.md)**
 
 Open a terminal on a Debian 13 practice machine. The first course uses Bash. You can start with the terminal you already have.
 
@@ -42,11 +42,7 @@ New to Linux? Start with C01. If you already use the terminal, choose a course b
 
 ## All lessons
 
-Open a course to see the lesson titles. Each lesson will get its own video, written guide, printable PDF and exercise thread as it goes live.
-
-<!-- When a lesson is published, replace its status with the real links. Keep the course code stable.
-Example row: | C01L01 | Your First 10 Minutes in the Linux Terminal | [Video](VIDEO_URL) · [Notes](01-terminal-essentials/01-first-boot/lesson.md) · [PDF](01-terminal-essentials/01-first-boot/lesson.pdf) · [Exercise](THREAD_URL) |
--->
+Open a course and choose **Notes** to follow along in your terminal. Choose **Exercise** to jump to the challenge at the end of a lesson.
 
 <a name="course-01"></a>
 <details open>
@@ -56,9 +52,9 @@ Identify your machine, organize a project and check which tools are installed.
 
 | ID | Lesson | Resources |
 | --- | --- | --- |
-| C01L01 | Your First 10 Minutes in the Linux Terminal | Coming soon |
-| C01L02 | Build Your Developer Workspace in Linux | Coming soon |
-| C01L03 | Essential Linux Tools Every Developer Needs | Coming soon |
+| C01L01 | Your First Linux Terminal Commands | [Notes](01-terminal-essentials/C01L01.md) · [Exercise](01-terminal-essentials/C01L01.md#exercise) |
+| C01L02 | Build Your Developer Workspace in Linux | [Notes](01-terminal-essentials/C01L02.md) · [Exercise](01-terminal-essentials/C01L02.md#exercise) |
+| C01L03 | Essential Linux Tools Every Developer Needs | [Notes](01-terminal-essentials/C01L03.md) · [Exercise](01-terminal-essentials/C01L03.md#exercise) |
 
 </details>
 
@@ -173,10 +169,10 @@ Audit your folders, save selected settings and test your setup on a clean copy.
 
 ## Practice with us
 
-Each video stays in the terminal. Follow the English on-screen explanations at your own pace, with English and Turkish captions available. The written guides and PDFs are in English.
+The lessons use English on-screen explanations and Turkish subtitles. The English notes include commands you can copy into Bash.
 
 1. **Try the challenge** at the end of each lesson using the commands you just learned.
-2. **Share your approach** in the lesson's exercise thread. Look for its code, such as `C01L01`, under **Learning → Exercises** in [Discussions](https://github.com/mydailyshell/mydailyshell-docs/discussions).
+2. **Share your approach** in the lesson's exercise thread. Look for its code, such as `C01L01`, in [Exercises](https://github.com/mydailyshell/mydailyshell-docs/discussions/categories/exercises).
 3. **Check your work** at the start of the next lesson, even when it begins a new course.
 
 Stuck? In **Q&A**, include the lesson code, what you expected and a short error message. Remove usernames, hostnames, private paths and credentials before posting.
