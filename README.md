@@ -42,7 +42,7 @@ New to Linux? Start with C01. If you already use the terminal, choose a course b
 
 ## All lessons
 
-Open a course and choose **Notes** to follow along in your terminal. Choose **Exercise** to jump to the challenge at the end of a lesson.
+Open a course and choose **Notes** to follow along in your terminal. Choose **Exercise** to open the lesson challenge.
 
 <a name="course-01"></a>
 <details open>
@@ -52,7 +52,7 @@ Identify your machine, organize a project and check which tools are installed.
 
 | ID | Lesson | Resources |
 | --- | --- | --- |
-| C01L01 | Your First Linux Terminal Commands | [Video](https://youtu.be/1IOWB-9-f3s) · [Notes](01-terminal-essentials/C01L01.md) · [Exercise](01-terminal-essentials/C01L01.md#exercise) |
+| C01L01 | Your First Linux Terminal Commands | [Video](https://youtu.be/1IOWB-9-f3s) · [Notes](01-terminal-essentials/C01L01.md) · [Exercise](https://github.com/mydailyshell/mydailyshell-docs/discussions/2) |
 | C01L02 | Build Your Developer Workspace in Linux | [Video](https://youtu.be/1JkuZ9pDn7k) · [Notes](01-terminal-essentials/C01L02.md) · [Exercise](01-terminal-essentials/C01L02.md#exercise) |
 | C01L03 | Essential Linux Tools Every Developer Needs | [Video](https://youtu.be/Q5c6FyiO-TA) · [Notes](01-terminal-essentials/C01L03.md) · [Exercise](01-terminal-essentials/C01L03.md#exercise) |
 
